@@ -14,6 +14,9 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 ct_configure_compiler()
 include(Dependencies)
 
+include(IWYU-Implementation)
+ct_setup_iwyu()
+
 # Setup a 'solution' target
 file(GLOB SOLUTION_SOURCES CONFIGURE_DEPENDS src/*.cpp)
 list(LENGTH SOLUTION_SOURCES SOLUTION_SOURCES_LENGTH)
